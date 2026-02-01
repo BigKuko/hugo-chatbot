@@ -1,0 +1,121 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b2cff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenedor principal */
+.container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.top {
+  background: #ffd500;
+  padding: 18px;
+  text-align: center;
+}
+
+.top h1 {
+  font-size: 1.5rem;
+  color: #0b2cff;
+}
+
+.top span {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  color: #000;
+}
+
+/* Chat */
+.chat {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f1f4ff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Mensajes */
+.msg {
+  padding: 12px 14px;
+  border-radius: 14px;
+  max-width: 80%;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Usuario */
+.user {
+  align-self: flex-end;
+  background: #0b2cff;
+  color: #ffffff;
+}
+
+/* Bot */
+.bot {
+  align-self: flex-start;
+  background: #ffd500;
+  color: #000000;
+}
+
+/* Controles */
+.controls {
+  display: flex;
+  padding: 12px;
+  gap: 10px;
+  background: #ffffff;
+  border-top: 2px solid #0b2cff;
+}
+
+#userInput {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #0b2cff;
+  outline: none;
+}
+
+button {
+  width: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #0b2cff;
+  color: #ffffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #001dbf;
+}
+
+/* Móvil */
+@media (max-width: 480px) {
+  .container {
+    height: 100vh;
+    border-radius: 0;
+  }
+}
